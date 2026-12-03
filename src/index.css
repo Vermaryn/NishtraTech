@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --color-ink: var(--site-background, #151614);
+  --color-paper: var(--site-text, #f0f0e9);
+  --color-accent: var(--site-accent-text, #d4f776);
+  --color-action: var(--site-accent, #d4f776);
+  --color-line: var(--site-border, #363831);
+  --color-stone-300: var(--site-secondary, #d6d3d1);
+  --color-stone-500: var(--site-control-border, #78716c);
+  --color-surface: var(--site-surface, #1c1e19);
+  --color-band: var(--site-band, #1b1d18);
+  --color-focus: var(--site-focus, #bef264);
+  --color-button-hover: var(--site-button-hover, #ffffff);
+  --font-sans: var(--font-dm-sans), sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), monospace;
+  --font-serif: var(--font-instrument-serif), serif;
+  --breakpoint-md: 50rem;
+}

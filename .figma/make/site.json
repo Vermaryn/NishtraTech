@@ -1,0 +1,10 @@
+{
+  "description": "Explore Nishtra Tech’s web development services, portfolio, process, and studio story, or submit a project enquiry for a tailored digital experience.",
+  "robots": {
+    "index": true
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
