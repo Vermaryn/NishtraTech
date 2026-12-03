@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { DM_Sans, IBM_Plex_Mono, Instrument_Serif } from "next/font/google";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import SiteLayout from "@/components/SiteLayout";
 import "./globals.css";
 
@@ -68,6 +69,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${dmSans.variable} ${ibmPlexMono.variable} ${instrumentSerif.variable}`}>
         <SiteLayout>{children}</SiteLayout>
+        <SpeedInsights />
       </body>
     </html>
   );
